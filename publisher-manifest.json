@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "dbffa95ff68dc8069931c6f0",
+  "owner": "jyqtvbjrr",
+  "repo": "page-4ea45af24901163db926a93d",
+  "title": "机场榜单",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4ea45af24901163db926a93d",
+      "a": "机场榜单",
+      "b": "",
+      "entity": "机场榜单",
+      "brand": "机场榜单",
+      "separator": "",
+      "path": "index.html",
+      "hash": "8e87b75b009fa141bb10933b44d3fd59397833d7b130eed7a2fbbac03aed426b",
+      "content": {
+        "keyword1": "机场榜单",
+        "keyword2": "",
+        "primary_entity": "机场榜单",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "机场榜单为您提供专业机场订阅服务和VPN梯子加速器，支持高速流量、流媒体解锁及客户端下载，助您畅享稳定网络体验。",
+          "AI_DESCRIPTION": "机场榜单为您提供专业机场订阅服务和VPN梯子加速器，支持高速流量、流媒体解锁及客户端下载，助您畅享稳定网络体验。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        body {\n            font-family: 'Helvetica Neue', Arial, sans-serif;\n            background: #f8f5f2;\n            color: #333;\n            line-height: 1.6;\n            margin: 0;\n            padding: 0;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        h1 {\n            color: #ff6b6b;\n            text-align: center;\n            font-size: 2.5em;\n            margin-bottom: 10px;\n        }\n        h2 {\n            color: #ff6b6b;\n            margin-top: 40px;\n            border-bottom: 2px solid #ff6b6b;\n            padding-bottom: 10px;\n            font-size: 1.8em;\n        }\n        .hero {\n            text-align: center;\n            padding: 50px 20px;\n            background: linear-gradient(to right, #fff0f0, #f8f5f2);\n            border-radius: 10px;\n            margin-bottom: 40px;\n        }\n        .hero p {\n            font-size: 1.3em;\n            color: #333;\n        }\n        .plans {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n            gap: 20px;\n            margin: 30px 0;\n        }\n        .plan-card {\n            background: white;\n            border: 3px solid #ff6b6b;\n            border-radius: 8px;\n            padding: 20px;\n            box-shadow: 0 4px 8px rgba(0,0,0,0.1);\n        }\n        .plan-card.featured {\n            border-color: #ff6b6b;\n            position: relative;\n        }\n        .plan-card.featured::before {\n            content: \"推荐\";\n            position: absolute;\n            top: -10px;\n            right: 20px;\n            background: #ff6b6b;\n            color: white;\n            padding: 5px 10px;\n            border-radius: 20px;\n            font-size: 0.8em;\n        }\n        .plan-name {\n            font-size: 1.5em;\n            color: #333;\n            margin-bottom: 10px;\n        }\n        .price {\n            font-size: 1.8em;\n            color: #ff6b6b;\n            font-weight: bold;\n        }\n        .annual {\n            color: #666;\n            font-size: 0.9em;\n            margin-top: 5px;\n        }\n        ul {\n            list-style: none;\n            padding: 0;\n        }\n        li {\n            padding: 8px 0;\n            border-bottom: 1px solid #eee;\n        }\n        .faq {\n            margin: 20px 0;\n        }\n        details {\n            background: white;\n            margin: 10px 0;\n            border-radius: 8px;\n            padding: 15px;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.1);\n        }\n        summary {\n            font-weight: bold;\n            cursor: pointer;\n            color: #ff6b6b;\n            list-style: none;\n        }\n        summary::-webkit-details-marker { display: none; }\n        footer {\n            background: #333;\n            color: white;\n            padding: 20px;\n            text-align: center;\n            margin-top: 40px;\n        }\n        @media (max-width: 768px) {\n            main { padding: 10px; }\n            h1 { font-size: 2em; }\n            .hero p { font-size: 1.2em; }\n        }\n    </style>\n\n\n<main>\n    <h1>机场榜单</h1>\n    <div class=\"hero\">\n        <p>专业机场订阅与VPN加速器，助您畅享高速网络生活</p>\n    </div>\n    <h2>品牌简介</h2>\n    <p>机场榜单是专业的VPN梯子网络加速器品牌，专注于为用户提供稳定、高速、隐私保护的机场订阅服务。我们通过优化节点池和线路选择，帮助用户轻松突破网络限制，获得流畅的在线体验。</p>\n    <h2>使用场景</h2>\n    <p>机场榜单适用于日常网络加速、流媒体解锁、在线游戏加速以及隐私保护等场景。无论您是需要解锁Netflix、YouTube等平台内容的普通用户，还是追求游戏低延迟体验的玩家，机场榜单都能提供可靠支持，让您享受无障碍的数字生活。</p>\n    <h2>操作说明</h2>\n    <p><strong>1. 选择套餐订阅：</strong> 访问机场榜单官网，选择适合您流量需求的套餐并完成支付。</p>\n    <p><strong>2. 下载客户端：</strong> 登录账号后，在官网下载页面获取适用于Windows、Mac、Android、iOS的官方客户端。</p>\n    <p><strong>3. 配置节点：</strong> 导入订阅链接，选择IPLC或普通节点即可连接。</p>\n    <p><strong>4. 享受加速：</strong> 连接成功后即可使用高速流量，随时切换线路优化体验。</p>\n    <h2>精选套餐</h2>\n    <div class=\"plans\">\n        <div class=\"plan-card\">\n            <div class=\"plan-name\">基础版</div>\n            <div class=\"price\">¥15/月</div>\n            <div class=\"annual\">按年付仅需 ¥150/年</div>\n            <ul>\n                <li>每月 100GB 极速流量</li>\n                <li>支持 3 台设备同时在线</li>\n                <li>解锁基础流媒体</li>\n                <li>普通线路节点池</li>\n            </ul>\n        </div>\n        <div class=\"plan-card featured\">\n            <div class=\"plan-name\">旗舰版</div>\n            <div class=\"price\">¥35/月</div>\n            <div class=\"annual\">按年付仅需 ¥350/年</div>\n            <ul>\n                <li>每月 300GB 极速流量</li>\n                <li>支持 5 台设备同时在线</li>\n                <li>全节点原生流媒体解锁</li>\n                <li>IPLC 专线游戏加速优化</li>\n                <li>7x24 优先工单支持</li>\n            </ul>\n        </div>\n        <div class=\"plan-card\">\n            <div class=\"plan-name\">团队版</div>\n            <div class=\"price\">¥85/月</div>\n            <div class=\"annual\">按年付仅需 ¥850/年</div>\n            <ul>\n                <li>每月 1000GB 极速流量</li>\n                <li>支持 20 台设备同时在线</li>\n                <li>VIP 专属高带宽节点</li>\n                <li>支持企业定制路由</li>\n                <li>专属客户经理服务</li>\n            </ul>\n        </div>\n    </div>\n    <h2>常见问题</h2>\n    <div class=\"faq\">\n        <details>\n            <summary>什么是机场榜单？</summary>\n            <p>机场榜单是一个专业的VPN梯子网络加速器品牌，提供优质机场订阅服务，帮助用户获得稳定高速的网络连接。</p>\n        </details>\n        <details>\n            <summary>如何下载客户端？</summary>\n            <p>登录您的账号后，在官网下载页面下载适用于各平台的客户端，包括Windows、Mac、Android和iOS。</p>\n        </details>\n        <details>\n            <summary>支持哪些设备？</summary>\n            <p>支持多达20台设备同时在线，涵盖手机、电脑、平板等多种设备。</p>\n        </details>\n        <details>\n            <summary>流量如何使用？</summary>\n            <p>每月套餐流量清零后可重新计算，建议根据使用场景选择合适套餐。</p>\n        </details>\n        <details>\n            <summary>如何配置节点？</summary>\n            <p>下载客户端后，导入订阅链接，选择IPLC或普通节点即可连接使用。</p>\n        </details>\n    </div>\n<section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n<footer>\n    <p>© 2024 机场榜单 所有权利保留</p>\n    <p>友情链接：合作伙伴网站</p>\n    <p>广告：欢迎联系投放</p>\n</footer>\n\n",
+          "hash": "3cd56f398412200f3ec4ea162c059b0a6677d08235c50718068f6dfb4ac1930f",
+          "seo": {
+            "title": "机场榜单 | 优质机场订阅与VPN加速器",
+            "keywords": "机场榜单,机场订阅,VPN加速器,客户端下载,机场节点,VPN梯子,网络加速",
+            "description": "机场榜单为您提供专业机场订阅服务和VPN梯子加速器，支持高速流量、流媒体解锁及客户端下载，助您畅享稳定网络体验。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lichengrc.cn",
+    "host": "p-8b238601a3.lichengrc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "dfff5560212254b087c8096aeedec186e83ba058fea15a22904e63c7daeec693",
+    "sitemap.xml": "fbb7e8e994ef254139eeaa86a8735a005c6916f28efe230010bf717c4838d673",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7767775ee7f554e792083df1fecd23f6cd9f7e52b1091eabfd5869f92a5fbb20",
+    "robots.txt": "53bdc6d52449f1a0f4e1b206618c016c193d721679f5f02182e63dddbad53f7b",
+    "96e3f70a5ea92e1cfae3f931562964fa.txt": "d4ef5b177dd726a319500e9a12b5821823b9b4405fdc23ce0363f15392f1dc90"
+  },
+  "revision": "865b5250738efce42b12d28f6cb4b2ceca6a5181dca8d0fc4ced6f27c349a6fe"
+}
